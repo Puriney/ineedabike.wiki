@@ -1,6 +1,7 @@
 **Initiate new branch**
 
 ```
+## Take yy1533 as example, change to your own branch name as you like
 git checkout -b yy1533
 # dev
 git add . 
